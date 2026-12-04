@@ -1,0 +1,3 @@
+# Annexe juridique — TRADING
+Brouillon avant validation juridique. Protéger les actifs, secrets, revenus, preuves et droits de l'entreprise dans les limites légales. Risques de perte, absence de garantie de rendement, conformité réglementaire.
+CGU : identifier l'éditeur, préciser rôles, prix, obligations, responsabilité selon rôle réel, suspension proportionnée, réclamations et droits impératifs. Confidentialité : finalités, bases légales, minimisation, accès, destinataires, transferts, conservation, droits et sécurité. Pages publiques versionnées, preuve horodatée d'acceptation CGU, consentements facultatifs distincts. Adapter et joindre les textes complets du dossier juridique SIKIDA avant publication. Aucun droit impératif ne peut être écarté.
